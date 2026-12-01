@@ -30,6 +30,7 @@ const aliases = {
     'foodandlodgingday',
     'foodandlodgingamount',
     'foodandlodgingperday',
+    'Food/Day+Lodging/Day',
   ],
   travel: ['traveltofro', 'traveltoandfro'],
   totalAmount: ['totalamount'],
